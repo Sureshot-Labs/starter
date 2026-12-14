@@ -67,7 +67,19 @@ loadable sections. These ship with the LLVM toolchain:
 
 Firmware signing and UF2 packing are done by two Python scripts in the SDK
 (`signer.py`, `uf2ify.py`), invoked automatically by the Makefile. Any recent
-Python 3 works; no extra packages are required for the default flow.
+Python 3 works. `signer.py` loads the **libsodium** system library for
+ed25519ph signing, so install it too:
+
+```bash
+sudo apt install libsodium-dev     # Debian / Ubuntu
+brew install libsodium             # macOS
+```
+
+Without it, signing stops with `libsodium.so: cannot open shared object file`.
+
+The C SDK route ([docs/your-own-program.md](your-own-program.md)) uses a
+different toolchain: xPack `riscv-none-elf-gcc` 15.2.0 plus
+`pip install pyserial pure25519`.
 
 ---
 
