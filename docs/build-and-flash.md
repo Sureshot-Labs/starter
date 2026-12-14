@@ -17,6 +17,13 @@ mass-storage volume.
 > The `examples/*.rs` and `examples/hello_c.c` files in *this* repo are copies
 > of the SDK's examples so you can read them first.
 
+> **Bootloader start address.** `baochip-sdk` (archived in May 2026) places
+> `_start` at `0x60060300`. boot1 builds after the 15 August 2026 boot-header
+> fix jump to `0x60060400`, so these images are likely not to start on a
+> current bootloader; check yours with `audit` at the boot1 prompt. To build
+> your own C or Rust program on a current bootloader, see
+> [4. Compiling and Flashing Your Own Program](your-own-program.md).
+
 ---
 
 ## The build pipeline
