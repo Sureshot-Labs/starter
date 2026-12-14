@@ -39,6 +39,7 @@ at the complete upstream source (see [Attribution](#attribution) and
   - [1. Environment Setup](docs/setup.md)
   - [2. Build & Flash](docs/build-and-flash.md)
   - [3. Resources & Cross-References](docs/resources.md)
+  - [4. Your Own C or Rust Program](docs/your-own-program.md)
 - [Examples](#examples)
 - [Hardware Notes](#hardware-notes)
 - [Attribution](#attribution)
@@ -104,6 +105,7 @@ Then jump to:
 1. **[docs/setup.md](docs/setup.md)** — install Rust, the RISC-V target, GCC, and picolibc.
 2. **[docs/build-and-flash.md](docs/build-and-flash.md)** — build a UF2 and flash it to the board.
 3. **[docs/resources.md](docs/resources.md)** — datasheets, register docs, bootloader updates, serial console.
+4. **[docs/your-own-program.md](docs/your-own-program.md)** — compile and flash your own C or Rust program.
 
 ---
 
